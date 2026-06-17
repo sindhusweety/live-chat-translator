@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+    Configuration for ChatReaderAccessibilityService.
+
+    packageNames is intentionally left unset (commented below) to start
+    in "all apps" mode for development. Before any real release, this
+    should be restricted to an explicit allow-list of chat app package
+    names (WhatsApp, Snapchat, Messenger, Telegram, etc.) so the service
+    only ever reads text from apps the user has actually picked, not
+    everything system-wide. This is both better practice for user trust
+    and required for a clean Play Store review of accessibility usage.
+-->
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeWindowStateChanged|typeWindowContentChanged"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagRetrieveInteractiveWindows|flagReportViewIds"
+    android:canRetrieveWindowContent="true"
+    android:notificationTimeout="200"
+    android:description="@string/accessibility_service_description" />
+    <!--
+    android:packageNames="com.whatsapp,com.snapchat.android,com.facebook.orca,org.telegram.messenger"
+    -->

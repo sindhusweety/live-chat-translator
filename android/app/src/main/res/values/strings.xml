@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Live Chat Translator</string>
+
+    <string name="onboarding_explainer">Translate chats live inside apps like WhatsApp, Snapchat, and Messenger. Two permissions are needed below, and you can revoke either at any time in system settings.</string>
+
+    <string name="accessibility_permission_title">1. Read chat text</string>
+    <string name="accessibility_permission_explainer">Lets this app read message text from the chat apps you use, only while you have this enabled, so it can translate it. Text is processed on your device and never sent to a server.</string>
+
+    <string name="overlay_permission_title">2. Show translations on screen</string>
+    <string name="overlay_permission_explainer">Lets this app draw the translated text in a small bubble on top of your chat app.</string>
+
+    <string name="btn_enable_accessibility">Enable in Settings</string>
+    <string name="btn_enable_overlay">Enable in Settings</string>
+
+    <string name="status_enabled">Status: Enabled</string>
+    <string name="status_disabled">Status: Not enabled</string>
+
+    <string name="accessibility_service_description">Reads chat message text from supported apps (WhatsApp, Snapchat, Messenger, Telegram) so Live Chat Translator can show translations. Processing happens on-device; no chat content is sent to any server.</string>
+</resources>

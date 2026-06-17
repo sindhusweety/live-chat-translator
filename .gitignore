@@ -1,0 +1,34 @@
+# --- Python (core/, desktop/) ---
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+
+# --- Android ---
+android/.gradle/
+android/build/
+android/app/build/
+android/local.properties
+android/.idea/
+android/*.iml
+android/captures/
+android/.cxx/
+
+# --- iOS / Xcode ---
+ios/build/
+ios/DerivedData/
+ios/*.xcuserstate
+ios/**/*.xcuserdatad/
+ios/Pods/
+
+# --- Chrome extension ---
+chrome-extension/node_modules/
+chrome-extension/dist/
+
+# --- General ---
+.DS_Store
+.env
+*.log
